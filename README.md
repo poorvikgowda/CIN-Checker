@@ -119,7 +119,16 @@ filesure-cin-checker/
 │   ├── index.css
 │   └── main.tsx
 ├── ai-chats/
-│   └── README.md
+│   ├── README.md
+│   ├── 01-project-planning-and-requirements.md
+│   ├── 02-cin-and-llpin-structure-and-validation-logic.md
+│   ├── 03-frontend-development.md
+│   ├── 04-validation-results-and-error-handling.md
+│   ├── 05-bulk-validation-search-and-filters.md
+│   ├── 06-csv-export.md
+│   ├── 07-testing-and-bug-fixing.md
+│   ├── 08-github-and-vercel-deployment.md
+│   └── 09-final-project-review.md
 ├── netlify.toml
 ├── vercel.json
 ├── package.json
@@ -204,4 +213,4 @@ Run all checks together with `npm run verify`:
 
 ## AI-Assisted Development Disclosure
 
-This application was developed with AI engineering assistance (architecture planning, implementation, test authoring, automated checks, and code/accessibility audit). Authentic, unedited AI conversation exports belong in `ai-chats/` (see [`ai-chats/README.md`](./ai-chats/README.md)).
+This application was developed with AI engineering assistance (architecture planning, implementation, test authoring, automated checks, and code/accessibility audit). Structured development logs covering each phase live in [`ai-chats/`](./ai-chats/README.md), where genuine, unedited external AI conversation exports can also be added.
